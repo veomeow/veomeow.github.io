@@ -23,8 +23,8 @@ OWASP(Open Worldwide Application Security Project)는 소프트웨어 보안을 
 이번 OWASP Korea Day 2026에서는 AI 시대의 보안을 주제로 다양한 보안 기술과 연구 사례, 실무 경험을 공유하는 발표가 진행되었습니다.
 
 <div style="display: flex; gap: 10px; align-items: center; justify-content: center;">
-  <img src="/assets/img/owasp-2026/컨퍼런스장.png" alt="컨퍼런스장" style="width: 48%; height: auto;">
-  <img src="/assets/img/owasp-2026/템플릿.png" alt="템플릿" style="width: 48%; height: auto;">
+  <img src="/assets/img/thumbnail/owasp-2026/컨퍼런스장.png" alt="컨퍼런스장" style="width: 48%; height: auto;">
+  <img src="/assets/img/thumbnail/owasp-2026/템플릿.png" alt="템플릿" style="width: 48%; height: auto;">
 </div>
 
 ## 후기
@@ -151,7 +151,7 @@ PM의 역할에 대해서도 말씀해주셨는데, 단순히 업무를 분배�
 
 하드 스킬도 아직 갈 길이 멀지만 소프트 스킬도 의식적으로 키워나가야겠습니다.
 
-![귀여운 원숭이](/assets/img/owasp-2026/원숭이.png)
+![귀여운 원숭이](/assets/img/thumbnail/owasp-2026/원숭이.png)
 
 귀여운 원숭이.
 
@@ -221,7 +221,7 @@ PM의 역할에 대해서도 말씀해주셨는데, 단순히 업무를 분배�
 
 [임베딩에서 원본을 복원한 사례](https://inversion.heaan.land/) 이 사이트에서 직접 해볼 수 있어용
 
-![임베딩 벡터 복원 시연](/assets/img/owasp-2026/임베딩벡터.png)
+![임베딩 벡터 복원 시연](/assets/img/thumbnail/owasp-2026/임베딩벡터.png)
 
 발표 중 발표자분께서 본인의 얼굴을 임베딩 벡터로 복원하는 과정을 실시간으로 보여주셨는데 기분이 썩 좋지 않다고 하셨습니다 ㅋㅋㅋㅋㅋ 발표를 듣던 모든 분들이 빵 터졌었습니다.
 
@@ -257,13 +257,13 @@ PM의 역할에 대해서도 말씀해주셨는데, 단순히 업무를 분배�
 
 제가 니트로 부스에 방문했을 땐 이미 다른 분이 가차 게임을 하고 계시길래 전 F1 레이싱 게임만 했습니다. 카트라이더 같았음.
 
-![니트로 부스](/assets/img/owasp-2026/니트로부스.png)
+![니트로 부스](/assets/img/thumbnail/owasp-2026/니트로부스.png)
 
 분명 시작할 땐 2등이었는데… 어쩌다 역주행을 해버렸고 그렇게 8등 했습니다. 슬프네요…
 
 부스 체험 후 레이싱과 가차 컨셉 기반인 것 같은 니트로 스티커도 받았습니다! 귀엽네용
 
-![니트로 스티커](/assets/img/owasp-2026/니트로스티커.png)
+![니트로 스티커](/assets/img/thumbnail/owasp-2026/니트로스티커.png)
 
 ---
 
