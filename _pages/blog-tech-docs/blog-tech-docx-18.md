@@ -183,7 +183,7 @@ http는 stateless(무상태)한 특성을 가지고 있어 이전 요청에서 �
 
 ## 공격 시나리오
 
-이해를 위해 https://top10.owasp.org/2025/A07_2025-Authentication_Failures/ → 이 문서에서 제공하는 공격 시나리오를 가져와봤습니당
+이해를 위해 [A07:2025 Authentication Failures](https://top10.owasp.org/2025/A07_2025-Authentication_Failures/) → 이 문서에서 제공하는 공격 시나리오를 가져와봤습니당
 
 <details markdown="1">
 <summary><b>Scenario #1 : Credential Stuffing</b></summary>
