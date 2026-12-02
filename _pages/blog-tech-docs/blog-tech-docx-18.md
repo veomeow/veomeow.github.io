@@ -96,7 +96,7 @@ OWASP Top 10:2025의 Authentication Failures 문서 중 Description 부분에서
 | 11 | 로그아웃하거나 일정 시간 동안 활동이 없을 때 사용자 세션 또는 인증 토큰을 적절하게 무효화하지 않는 경우 | 부적절한 세션 관리 |
 | 12 | 제공된 인증 정보의 사용 범위 및 사용 대상을 제대로 검증하지 않는 경우 | 부적절한 인증 절차 |
 
-*OWASP에서 공식적으로 구분한 유형은 아니고, 알아본 내용을 바탕으로 편의상 분류하였습니다. [https://top10.owasp.org/2025/A07_2025-Authentication_Failures/ 에 적힌 12가지 상황 + 구분 기준에 대한 표]*
+*OWASP에서 공식적으로 구분한 유형은 아니고, 알아본 내용을 바탕으로 편의상 분류하였습니다. [[A07:2025 Authentication Failures](https://top10.owasp.org/2025/A07_2025-Authentication_Failures/) 에 적힌 12가지 상황 + 구분 기준에 대한 표]*
 
 #### **1. 취약한 인증 정보 관리**
 
