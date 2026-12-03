@@ -31,8 +31,7 @@ QR Code(Quick Response Code)란, 일정량의 데이터(일련의 숫자나 URL 
 
 QR Code의 핵심 요소로 다음과 같은 것들이 있습니다.
 
-![QR Code의 핵심 요소](/assets/img/thumbnail/conference-review/image%2820261203-211502%29.png)
-
+![QR Code의 핵심 요소](/assets/img/thumbnail/conference-review/image.png)
 *QR Code의 핵심 요소*
 
 - Finder Patterns(보라색) : QR Code의 위치와 방향을 식별하기 위한 패턴
@@ -44,7 +43,6 @@ QR Code의 핵심 요소로 다음과 같은 것들이 있습니다.
 ### 공격자가 QR Code를 사용하는 이유
 
 ![공격자가 QR Code를 사용하는 이유](/assets/img/thumbnail/conference-review/image1.png)
-
 *공격자가 QR Code를 사용하는 이유*
 
 QR Code를 이용한 피싱 공격을 Quishing(QR Code + Phishing, 큐싱)이라고 합니다.
@@ -74,7 +72,7 @@ QR Code를 이용한 피싱 공격을 Quishing(QR Code + Phishing, 큐싱)이라
 
 #### Liam Jones의 탐지 방식
 
-[https://stripeolt.com/knowledge-hub/expert-intel/qr-code-phishing-detection/](https://stripeolt.com/knowledge-hub/expert-intel/qr-code-phishing-detection/)
+[Detecting QR Code Phishing Attacks • Stripe OLT](https://stripeolt.com/knowledge-hub/expert-intel/qr-code-phishing-detection/)
 
 영상에서 발표자는 QR Code 탐지 방식의 예시로 Liam Jones가 작성한 블로그 게시글을 소개하였습니다. Liam Jones는 이메일에서 이미지 첨부 파일을 추출하는 탐지 규칙을 만들고 추출한 이미지를 분석하여 QR Code를 찾는 과정을 자동화하였습니다.
 
@@ -112,7 +110,6 @@ Liam Jones가 소개하는 QR Code 탐지 과정은 다음과 같습니다.
 해당 발표에선 ASCII Art가 이미 널리 알려진 방식이므로 다른 방법을 찾아보았고, CSS를 이용해 QR Code를 표현한 CodePen 예제를 발견하였다고 합니다.
 
 ![CSS 기반 QR Code 예제](/assets/img/thumbnail/conference-review/image2.png)
-
 *CSS 기반 QR Code 예제*
 
 위 사진은 CSS의 box-shadow 속성을 이용해 QR Code의 흑백 모듈을 시각적으로 표현한 것입니다.
@@ -126,7 +123,6 @@ Liam Jones가 소개하는 QR Code 탐지 과정은 다음과 같습니다.
 앞서 소개한 Liam Jones의 탐지 방식과 같이 이미지 데이터를 대상으로 하는 기본적인 탐지 방식에서는 분석할 이미지가 없으므로 QR Code가 탐지되지 않을 수 있는 것입니다.
 
 ![이메일 클라이언트에 표시된 CSS 기반 QR Code](/assets/img/thumbnail/conference-review/image3png.png)
-
 *이메일 클라이언트에 표시된 CSS 기반 QR Code*
 
 하지만 이메일 클라이언트에 따라 해당 CSS가 정상적으로 렌더링되지 않는 문제가 있었다고 합니다.
@@ -143,7 +139,6 @@ Liam Jones가 소개하는 QR Code 탐지 과정은 다음과 같습니다.
 Outlook 데스크톱 클라이언트는 사용할 수 있는 HTML 태그와 CSS가 제한적이어서 해당 CSS 기반 QR Code가 정상적으로 표시되지 않았습니다.
 
 ![Outlook 데스크톱 클라이언트에 렌더링 되지 않은 CSS 기반 QR Code](/assets/img/thumbnail/conference-review/image4.png)
-
 *Outlook 데스크톱 클라이언트에 렌더링 되지 않은 CSS 기반 QR Code*
 
 발표자는 대규모 조직을 대상으로 작업했던 경험상 Outlook 데스크톱 클라이언트를 사용하는 경우가 많았기 때문에 QR Code를 표시하기 위해 다른 방식을 찾아보았다고 합니다.
@@ -155,7 +150,6 @@ Outlook 데스크톱 클라이언트는 사용할 수 있는 HTML 태그와 CSS�
 *HTML Table : HTML에서 행과 열로 이루어진 표를 표현하기 위해 사용하는 요소*
 
 ![HTML Table이란](/assets/img/thumbnail/conference-review/image5.png)
-
 *HTML Table이란*
 
 HTML Table의 각 셀을 하나의 픽셀처럼 이용하여 QR Code의 형태를 표현한 것입니다.
@@ -163,7 +157,6 @@ HTML Table의 각 셀을 하나의 픽셀처럼 이용하여 QR Code의 형태�
 CSS 기반 QR Code와 마찬가지로 실제 이미지 파일이 존재하지 않지만, 화면에는 QR Code의 형태로 나타납니다.
 
 ![HTML Table 기반 QR Code가 Outlook 데스크톱 클라이언트에서도 정상 표시](/assets/img/thumbnail/conference-review/image6.png)
-
 *HTML Table 기반 QR Code가 Outlook 데스크톱 클라이언트에서도 정상 표시*
 
 그리고 CSS 기반 QR Code와 달리 발표 당시 테스트한 Outlook 데스크톱 클라이언트에서도 정상적으로 표시되었다고 합니다.
@@ -177,7 +170,6 @@ CSS 기반 QR Code와 마찬가지로 실제 이미지 파일이 존재하지 �
 #### 이미지 기반 QR Code
 
 ![이미지 기반 QR Code 탐지 테스트](/assets/img/thumbnail/conference-review/image7.png)
-
 *이미지 기반 QR Code 탐지 테스트*
 
 base64로 인코딩된 QR Code 이미지가 포함된 이메일을 전송하였습니다. 결과는 보안 솔루션에서 해당 QR Code를 탐지하였으며, 내부에 담긴 URL도 확인 가능했다고 합니다.
@@ -185,7 +177,6 @@ base64로 인코딩된 QR Code 이미지가 포함된 이메일을 전송하였�
 #### HTML Table 기반 QR Code
 
 ![HTML Table 기반 QR Code 탐지 테스트](/assets/img/thumbnail/conference-review/image8.png)
-
 *HTML Table 기반 QR Code 탐지 테스트*
 
 HTML Table 기반 QR Code가 포함된 이메일을 전송하였을 땐 보안 솔루션에서 해당 Table을 이미지나 QR Code로 탐지하지 못하였으며, 내부에 담긴 URL도 추출되지 않았다고 합니다.
@@ -208,7 +199,6 @@ HTML Table 기반 QR Code가 포함된 이메일을 전송하였을 땐 보안 �
 발표자는 HTML Table로 QR Code를 표현할 수 있다면 이메일의 내용 자체도 HTML Table로 표현할 수 있지 않을까 생각하였다고 합니다.
 
 ![이메일 내용 난독화 관련 핵심 아이디어](/assets/img/thumbnail/conference-review/image9.png)
-
 *이메일 내용 난독화 관련 핵심 아이디어*
 
 AI를 이용해 이메일의 문맥을 파악하는 보안 솔루션들이 있다고 합니다. 이런 보안 솔루션은 이메일의 위험도에 따라 이메일을 사용자에게 전달하거나 샌드박스에서 분석하는 등의 작업을 수행한다고 합니다.
@@ -231,13 +221,11 @@ Crucible의 주요 기능은 다음과 같습니다.
 발표자는 해당 도구로 이메일 내용을 난독화하는 시연을 진행하였으나 오류가 발생해(ㅠ.ㅠ) 미리 준비한 결과를 보여주었습니다.
 
 ![Crucible을 이용한 이메일 내 특정 키워드 난독화 과정](/assets/img/thumbnail/conference-review/image10.png)
-
 *Crucible을 이용한 이메일 내 특정 키워드 난독화 과정*
 
 Crucible을 이용하여 이메일 내 특정 키워드를 난독화하는 과정입니다. 실행 결과를 보면 4종류의 키워드를 대상으로 총 9개의 텍스트가 HTML Table을 이용한 표현으로 대체되었습니다.
 
 ![HTML Table로 표현된 QR Code 및 텍스트 (빨간색 테두리로 표시된 영역)](/assets/img/thumbnail/conference-review/image11.png)
-
 *HTML Table로 표현된 QR Code 및 텍스트 (빨간색 테두리로 표시된 영역)*
 
 오른쪽 이미지에서 빨간색 테두리로 표시된 부분은 HTML Table로 표현된 영역입니다. 왼쪽 이미지처럼 사용자에게는 일반적인 텍스트와 QR Code로 보이지만, 실제로는 HTML Table로 구성되어 있습니다!!
